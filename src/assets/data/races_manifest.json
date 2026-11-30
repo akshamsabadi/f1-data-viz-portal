@@ -125,6 +125,12 @@
       "id": "las_vegas",
       "name": "Las Vegas Grand Prix",
       "file": "races/2026/las_vegas.json"
+    },
+    {
+      "year": 2026,
+      "id": "qatar",
+      "name": "Qatar Grand Prix",
+      "file": "races/2026/qatar.json"
     }
   ]
 }
