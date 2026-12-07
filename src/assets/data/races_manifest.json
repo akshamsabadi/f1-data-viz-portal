@@ -131,6 +131,12 @@
       "id": "qatar",
       "name": "Qatar Grand Prix",
       "file": "races/2026/qatar.json"
+    },
+    {
+      "year": 2026,
+      "id": "united_arab_emirates",
+      "name": "United Arab Emirates Grand Prix",
+      "file": "races/2026/united_arab_emirates.json"
     }
   ]
 }
